@@ -1,0 +1,6 @@
+com\apexcare\appointment\BillingClient.class
+com\apexcare\appointment\Appointment.class
+com\apexcare\appointment\AppointmentServiceApplication.class
+com\apexcare\appointment\PatientClient.class
+com\apexcare\appointment\AppointmentController.class
+com\apexcare\appointment\AppointmentRepository.class
